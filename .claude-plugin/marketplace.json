@@ -1,0 +1,12 @@
+{
+  "name": "wallgone",
+  "description": "Wallgone for Claude Code: links to foreign-language pages that open translated for the reader.",
+  "owner": { "name": "Wallgone", "email": "support@wallgone.com", "url": "https://wallgone.com" },
+  "plugins": [
+    {
+      "name": "wallgone",
+      "source": "./",
+      "description": "Make Wallgone links, which open a web page in another language translated for the reader, with its layout and photos, and read the account's links and usage."
+    }
+  ]
+}

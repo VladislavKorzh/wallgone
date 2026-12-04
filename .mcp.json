@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wallgone": {
+      "type": "http",
+      "url": "https://wallgone.com/mcp"
+    }
+  }
+}

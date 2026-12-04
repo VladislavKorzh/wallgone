@@ -1,0 +1,23 @@
+{
+  "name": "wallgone",
+  "displayName": "Wallgone",
+  "version": "1.0.0",
+  "description": "Make Wallgone links, which open a web page in another language translated for the reader, with its layout and photos, and read the account's links and usage. Includes the Wallgone MCP server and the Wallgone skill.",
+  "author": {
+    "name": "Wallgone",
+    "email": "support@wallgone.com",
+    "url": "https://wallgone.com"
+  },
+  "homepage": "https://wallgone.com/docs/ai",
+  "repository": "https://github.com/VladislavKorzh/wallgone",
+  "keywords": [
+    "translation",
+    "links",
+    "newsletter",
+    "mcp"
+  ],
+  "documentationUrl": "https://wallgone.com/docs/ai",
+  "privacyPolicyUrl": "https://wallgone.com/privacy",
+  "termsOfServiceUrl": "https://wallgone.com/terms",
+  "license": "MIT"
+}
